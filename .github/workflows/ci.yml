@@ -159,7 +159,7 @@ jobs:
           python-version: "3.11"
           enable-cache: true
           cache-dependency-glob: pyproject.toml
-      - uses: databricks/setup-cli@12452ad4003a2dd61d5a7cee30bc068f750a2e00 # v1.27.0
+      - uses: databricks/setup-cli@e1dad86b08f6ea07707aea128ec4bfa76af8db55 # v1.28.0
       # tests/integration/conftest.py reads LAKEFLOW_CATALOG. --dist loadgroup keeps the tests of each xdist_group on one
       # worker, so a run that a module-scoped fixture shares between them happens once.
       - run: >-
